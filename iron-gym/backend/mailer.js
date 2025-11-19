@@ -19,6 +19,8 @@ async function sendTrainerEmail(to, password) {
             <p><b>Email:</b> ${to}</p>
             <p><b>Password:</b> ${password}</p>
             <p>You can log in immediately from the app.</p>
+            </br>
+            <span style="text-align:center">AKA SOFTWARE</span>
         `,
     };
 
