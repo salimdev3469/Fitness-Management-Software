@@ -1,26 +1,19 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyA3ob4GnbzAKMvRM6mRn1uOpfIa2KjsJLo",
-    authDomain: "iron-squad-gym-software.firebaseapp.com",
-    projectId: "iron-squad-gym-software",
-    storageBucket: "iron-squad-gym-software.firebasestorage.app",
-    messagingSenderId: "553653925498",
-    appId: "1:553653925498:web:06eca8d974fade41196dc3"
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
-
-
 
 const app = initializeApp(firebaseConfig);
 
-// Auth export et
 export const auth = getAuth(app);
 export const db = getFirestore(app);
 export const storage = getStorage(app);

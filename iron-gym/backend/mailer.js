@@ -1,19 +1,16 @@
-
-
-
 const nodemailer = require("nodemailer");
 
 async function sendTrainerEmail(to, password) {
     const transporter = nodemailer.createTransport({
         service: "gmail",
         auth: {
-            user: "salimaka2014@gmail.com",  // Gmail hesabın
-            pass: "phfm qlfk ofey xxei",     // Gmail App Password
+            user: process.env.EMAIL_USER,
+            pass: process.env.EMAIL_PASS,
         },
     });
 
     const mailOptions = {
-        from: '"IronGym Admin" <salimaka2014@gmail.com>', // Buraya kendi mailini yaz
+        from: `"IronGym Admin" <${process.env.EMAIL_USER}>`,
         to,
         subject: "Your Trainer Account Information",
         html: `
