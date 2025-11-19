@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    overflow-x: hidden;
+    /* Dikey kaydırmayı koru */
+    overflow-y: scroll;
+    margin: 0;
+    background-color: rgb(17, 17, 17);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/*navbar*/
+#navbar {
+    padding: 1em;
+    border-bottom: 1px solid white;
+    position: sticky;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav-groups {
+    display: flex;
+    gap: 2em;
+}
+
+.nav-groups img {
+    width: 20em;
+}
+
+.nav-links {
+    color: white;
+    font-size: 1.8em;
+    text-decoration: none;
+}
+
+/*Banner*/
+#banner {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+#leftpane {
+    padding: 3em;
+}
+
+#upside {
+    font-size: 7em;
+}
+
+#downside {
+    font-size: 2em;
+}
+
+
+.panes {
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+    gap: 10px;
+}
+
+.video-overlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.video-overlay video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-overlay::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(to left, transparent, rgba(17, 17, 17, 17));
+    pointer-events: none;
+}
+
+/*Customer Cards*/
+#customer-sec {
+    margin: 2em;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.customer {
+    border: 1px solid whitesmoke;
+    width: fit-content;
+    background-color: rgb(56, 56, 56);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.customer p {
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.customer-pic {
+    border-radius: 50%;
+    margin-bottom: 0.5em;
+}
+
+/*Nodes*/
+
+.node {
+    border: 1px solid rgb(53 52 52);
+    margin: 5em;
+    border-radius: 1em;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1em;
+}
+
+.node span {
+    color: white;
+    font-size: 4em;
+    max-width: 50%;
+}
+
+/*WeTeach*/
+
+#we-teach {
+    margin: 2em;
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+    align-items: center;
+    color: white;
+}
+
+#text-part {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 50%;
+}
+
+#text-part span {
+    font-size: 5em;
+}
+
+#text-part p {
+    font-size: 1.5em;
+    line-height: 1.5em;
+}
+
+#we-teach img {
+    width: 20%;
+}
+
+#we-teach button {
+    font-weight: 700;
+    position: relative;
+    font-size: 0.3em;
+    height: 13em;
+    width: 30%;
+    border: 1px solid #12e3ff;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    overflow: hidden;
+    transition: color 0.3s ease;
+}
+
+#we-teach button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: #12e3ff;
+    z-index: 0;
+    transition: width 0.5s ease;
+}
+
+#we-teach button:hover::before {
+    width: 100%;
+}
+
+#we-teach button:hover {
+    color: black;
+    /* İstersen beyaz da kalabilir */
+}
+
+#we-teach button span {
+    position: relative;
+    z-index: 1;
+}
+
+/*Supplement*/
+#supplement-sec {
+    gap: 1em;
+    flex-wrap: wrap;
+    margin: 4em;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#supplement-sec img {
+    background: rgb(17, 17, 17);
+    object-fit: contain;
+}
+
+.section-text {
+    color: white;
+    font-size: 5em;
+    font-weight: 100;
+    text-align: left !important;
+    margin: 4em 0 0 1em;
+}
+
+/*Pricing*/
+#pricing {
+    margin: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 2em;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/*Software*/
+.software-sec {
+    margin: 5em 3em;
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+    color: white;
+}
+
+.software-sec img {
+    width: 20%;
+}
+
+.soft-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 50%;
+}
+
+.soft-text span {
+    font-size: 4.5em;
+    line-height: 1.5em;
+    font-weight: 400;
+}
+
+.soft-text li {
+    font-size: 1.5em;
+    line-height: 1.9em;
+    font-weight: 200;
+}
