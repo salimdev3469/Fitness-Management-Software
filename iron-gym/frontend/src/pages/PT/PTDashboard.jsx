@@ -104,7 +104,7 @@ const PTDashboard = () => {
         <div style={{ minHeight: "100vh", backgroundColor: "#0a0a0a", color: "#fff", padding: "3rem 2rem" }}>
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
                 {/* Header */}
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div id="trainer-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                     <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
                         <img src={trainerImg} alt="Trainer" style={{ width: "70px", height: "70px", borderRadius: "50%", border: "2px solid #fff", objectFit: "cover" }} />
                         <div>
@@ -301,6 +301,11 @@ const PTDashboard = () => {
         margin-top: 1rem;
         gap: 0.5rem;
     }
+        @media (max-width: 500px) {
+            #trainer-header {
+                flex-direction: column;
+            }
+        }
             `}</style>
         </div>
     );

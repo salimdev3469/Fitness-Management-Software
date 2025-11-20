@@ -323,7 +323,7 @@ const ClientDashboard = () => {
             <style>{`
                 .dashboard-container { min-height:100vh; background-color:#0a0a0a; color:#fff; overflow:auto; display:flex; justify-content:center; align-items:flex-start; padding:3rem 2rem;}
                 .dashboard-main { width:100%; max-width:1200px; display:flex; flex-direction:column; gap:2.5rem;}
-                .dashboard-header { display:flex; justify-content:space-between; align-items:center;}
+                .dashboard-header { display:flex; flex-direction: column; justify-content:space-between; align-items:center;}
                 .profile-info { display:flex; align-items:center; gap:1rem; font-size:1.8rem;}
                 .profile-img { width:90px; height:90px; border-radius:50%; border:2px solid #fff; object-fit:cover;}
                 .dashboard-header h1 span { color:#aaa;}
@@ -345,6 +345,7 @@ const ClientDashboard = () => {
                 .popup-actions { display:flex; justify-content:space-between; margin-top:1rem; }
                 .close-btn { background:#666; padding:0.7rem 1.2rem; border-radius:6px; border:none; cursor:pointer; color:white; }
                 .save-btn { background:green; padding:0.7rem 1.2rem; border-radius:6px; border:none; cursor:pointer; color:white; }
+                @media (max-width: 600px) {.profile-info{font-size:unset !important;}}
             `}</style>
         </div>
     );

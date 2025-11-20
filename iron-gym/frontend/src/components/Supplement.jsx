@@ -22,10 +22,10 @@ const Supplement = ({ imgSrc, name }) => {
         >
             <Card
                 sx={{
-                    width: 420,
+                    width: { xs: "85vw", sm: "300px", md: "350px", lg: "420px" },
                     maxWidth: "100%",
                     position: "relative",
-                    background: "rgba(255, 255, 255, 0.05)", // 👈 hafif cam efekti
+                    background: "rgba(255, 255, 255, 0.05)",
                     backdropFilter: "blur(12px)",
                     WebkitBackdropFilter: "blur(12px)",
                     border: "1px solid rgba(255, 255, 255, 0.2)",
@@ -48,22 +48,29 @@ const Supplement = ({ imgSrc, name }) => {
                 }}
             >
                 <CardOverflow>
-                    <AspectRatio sx={{ minWidth: 200 }}>
+                    <div
+                        style={{
+                            width: "100%",
+                            display: "flex",
+                            justifyContent: "center",
+                            alignItems: "center",
+                            padding: "20px 0",
+                        }}
+                    >
                         <img
                             src={imgSrc || whey}
-                            loading="lazy"
                             alt={name || "Supplement"}
                             style={{
-                                width: 420,
+                                width: "100%",
+                                maxWidth: "260px",   // 👈 resim asla taşmaz
+                                height: "auto",
                                 objectFit: "contain",
-                                objectPosition: "center",
-                                transition: "transform 0.4s ease",
+                                display: "block",
                             }}
-                            onMouseOver={(e) => (e.currentTarget.style.transform = "scale(1.05)")}
-                            onMouseOut={(e) => (e.currentTarget.style.transform = "scale(1)")}
                         />
-                    </AspectRatio>
+                    </div>
                 </CardOverflow>
+
 
                 <CardContent>
                     <Typography

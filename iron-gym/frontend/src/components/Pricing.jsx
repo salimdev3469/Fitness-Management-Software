@@ -1,7 +1,7 @@
 // Pricing.jsx
 import '../assets/css/main.css';
 import * as React from 'react';
-import { motion } from 'framer-motion'; // 👈 animasyon için
+import { motion } from 'framer-motion';
 import Button from '@mui/joy/Button';
 import Card from '@mui/joy/Card';
 import CardActions from '@mui/joy/CardActions';
@@ -24,6 +24,11 @@ const Pricing = ({ name, price, checks = [], mostPopular }) => {
                 ease: [0.25, 0.1, 0.25, 1],
             }}
             viewport={{ once: true, amount: 0.3 }}
+            style={{
+
+                display: "flex",
+                justifyContent: "center"
+            }}
         >
             <Card
                 size="lg"
@@ -31,9 +36,17 @@ const Pricing = ({ name, price, checks = [], mostPopular }) => {
                 color="neutral"
                 invertedColors
                 sx={{
-                    height: 420,
-                    bgcolor: 'rgba(20,20,20,0.6)', // 👈 hafif transparan arka plan
-                    backdropFilter: 'blur(12px)', // 👈 cam efekti
+                    width: {
+                        xs: "100%",   // mobil
+                        sm: "90%",    // küçük tablet
+                        md: "360px",  // normal ekran
+                    },
+                    height: {
+                        xs: "auto",
+                        md: 420,
+                    },
+                    bgcolor: 'rgba(20,20,20,0.6)',
+                    backdropFilter: 'blur(12px)',
                     border: '1px solid',
                     borderColor: 'neutral.700',
                     display: 'flex',
@@ -45,7 +58,7 @@ const Pricing = ({ name, price, checks = [], mostPopular }) => {
                     },
                 }}
             >
-                <Typography level="h1" sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+                <Typography level="h1" sx={{ display: 'flex', alignItems: 'center', gap: 1, fontSize: { xs: 'xl', md: '2xl' } }}>
                     {name}
                     {mostPopular && (
                         <Chip size="sm" variant="outlined" color="warning">
@@ -61,11 +74,15 @@ const Pricing = ({ name, price, checks = [], mostPopular }) => {
                     sx={{
                         flexGrow: 1,
                         display: 'grid',
-                        gridTemplateColumns: '1fr 1fr',
+                        gap: 1,
+                        gridTemplateColumns: {
+                            xs: '1fr',      // mobilde TEK sütun
+                            sm: '1fr 1fr',  // tablet ve üstü İKİ sütun
+                        },
                     }}
                 >
                     {checks.map((item) => (
-                        <ListItem key={item}>
+                        <ListItem key={item} sx={{ fontSize: { xs: 'sm', md: 'md' } }}>
                             <ListItemDecorator>
                                 <Check />
                             </ListItemDecorator>
@@ -77,13 +94,15 @@ const Pricing = ({ name, price, checks = [], mostPopular }) => {
                 <Divider inset="none" />
 
                 <CardActions>
-                    <Typography level="title-lg" sx={{ mr: 'auto' }}>
-                        {price}€{' '}
+                    <Typography level="title-lg" sx={{ mr: 'auto', fontSize: { xs: 'md', md: 'lg' } }}>
+                        {price}€
                         <Typography textColor="text.tertiary" sx={{ fontSize: 'sm' }}>
                             / month
                         </Typography>
                     </Typography>
-                    <Button endDecorator={<KeyboardArrowRight />}>Start now</Button>
+                    <Button size="md" endDecorator={<KeyboardArrowRight />}>
+                        Start now
+                    </Button>
                 </CardActions>
             </Card>
         </motion.div>

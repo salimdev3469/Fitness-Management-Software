@@ -230,7 +230,8 @@ body {
     font-size: 5em;
     font-weight: 100;
     text-align: left !important;
-    margin: 4em 0 0 1em;
+    margin-left: 1em;
+    display: block;
 }
 
 /*Pricing*/
@@ -275,4 +276,266 @@ body {
     font-size: 1.5em;
     line-height: 1.9em;
     font-weight: 200;
+}
+
+/* ===========================
+   RESPONSIVE (TABLET)
+   =========================== */
+@media (max-width: 992px) {
+
+    /* Navbar */
+    .nav-links {
+        font-size: 1.3em;
+    }
+
+    #balyoz {
+        width: 610px;
+        top: 750px;
+        left: 18%;
+    }
+
+    .nav-groups img {
+        width: 14em;
+    }
+
+    /* Banner */
+    #upside {
+        font-size: 4em;
+    }
+
+    #downside {
+        font-size: 1.5em;
+    }
+
+    /* Nodes */
+    .node span {
+        font-size: 2.5em;
+    }
+
+    /* We Teach */
+    #text-part span {
+        font-size: 3.5em;
+    }
+
+    #text-part p {
+        font-size: 1.2em;
+    }
+
+    /* Software */
+    .soft-text span {
+        font-size: 3em;
+    }
+}
+
+
+/* ===========================
+   RESPONSIVE (MOBILE)
+   =========================== */
+@media (max-width: 768px) {
+
+    /* ============= NAVBAR ============= */
+    #navbar {
+        flex-direction: column;
+        gap: 1em;
+        text-align: center;
+    }
+
+    .nav-groups img {
+        width: 10em;
+    }
+
+    .nav-links {
+        font-size: 1.2em;
+    }
+
+
+    /* ============= BANNER ============= */
+    #banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .panes {
+        max-width: 100% !important;
+    }
+
+    #upside {
+        font-size: 3em;
+        line-height: 1.1em;
+    }
+
+    #downside {
+        font-size: 1.2em;
+    }
+
+    .video-overlay {
+        height: 250px;
+        border-radius: 8px;
+    }
+
+
+    /* ============= CUSTOMER CARDS ============= */
+    #customer-sec {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+    .big-text-section {
+        position: unset !important;
+        height: 9em !important;
+    }
+
+    #balyoz {
+        width: 310px;
+        top: 350px;
+        left: 38%;
+    }
+
+    .customer p {
+        font-size: 1.2em;
+    }
+
+
+    /* ============= NODES ============= */
+    .node {
+        flex-direction: column;
+        text-align: center;
+        gap: 1em;
+        margin: 2em 0.5em;
+    }
+
+    .node span {
+        font-size: 2em;
+        max-width: 100%;
+    }
+
+
+    /* ============= WE TEACH ============= */
+    #we-teach {
+        flex-direction: column;
+        text-align: center;
+        gap: 2em;
+    }
+
+    #text-part {
+        max-width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #text-part span {
+        font-size: 2.5em;
+    }
+
+    #we-teach img {
+        width: 50%;
+    }
+
+    #we-teach button {
+        width: 60%;
+        height: auto;
+        font-size: .6em;
+        padding: 1em;
+    }
+
+
+    /* ============= SUPPLEMENTS ============= */
+    .section-text {
+        font-size: 2.5em;
+        text-align: center !important;
+        margin: 1em 0;
+    }
+
+    #supplement-sec {
+        flex-direction: column;
+        gap: 1em;
+        margin: 0.4em !important;
+        flex-wrap: unset !important;
+    }
+
+
+    /* ============= PRICING ============= */
+    #pricing {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+
+    .contact-section {
+        width: unset !important;
+        padding: unset !important;
+        flex-direction: column-reverse !important;
+    }
+
+    .form-col {
+        padding: 0.2em;
+    }
+
+    .form-col h1 {
+        font-size: 2.8rem !important;
+    }
+
+    .trainer-side img {
+        left: -21% !important;
+    }
+
+
+    /* ============= SOFTWARE SECTION ============= */
+    .software-sec {
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .software-sec img {
+        width: 60%;
+    }
+
+    .soft-text {
+        max-width: 100%;
+    }
+
+    .soft-text span {
+        font-size: 2.5em;
+    }
+
+    .soft-text li {
+        font-size: 1.2em;
+    }
+
+    #balyoz {
+        width: 360px !important;
+        top: 175px !important;
+        left: 59% !important;
+    }
+}
+
+
+/* ===========================
+   SMALL MOBILE < 480px
+   =========================== */
+@media (max-width: 480px) {
+
+    #upside {
+        font-size: 2.2em;
+    }
+
+    #balyoz {
+        width: 310px !important;
+        top: 110px !important;
+        left: 51% !important;
+    }
+
+    #downside {
+        font-size: 1em;
+    }
+
+    .soft-text span {
+        font-size: 2em;
+    }
+
+    .section-text {
+        font-size: 3em;
+        margin-left: 0.5em;
+    }
 }

@@ -8,7 +8,10 @@ import LocationOnRoundedIcon from '@mui/icons-material/LocationOnRounded';
 const CardNode = ({ direction, videoSrc, text }) => {
     // 1. Define the Card component as a variable to avoid repetition.
     const cardComponent = (
-        <Card sx={{ minHeight: '380px', width: 520 }}>
+        <Card sx={{
+            minHeight: { xs: 250, sm: 300, md: 380 },
+            width: { xs: '100%', sm: '90%', md: 520 },
+        }}>
             <CardCover>
                 <video src={videoSrc}></video>
             </CardCover>

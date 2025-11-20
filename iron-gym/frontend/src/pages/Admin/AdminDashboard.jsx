@@ -166,10 +166,10 @@ const AdminDashboard = () => {
             <ToastContainer />
             <motion.div style={{ width: "100%", maxWidth: "1200px", display: "flex", flexDirection: "column", gap: "2.5rem" }}>
                 {/* HEADER */}
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div id="admin-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                     <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
                         <img src={profileImg} alt="Admin" style={{ width: 90, height: 90, borderRadius: "50%", border: "2px solid #fff", objectFit: "cover" }} />
-                        <div style={{ fontSize: "1.6em" }}>
+                        <div id="admin-name" style={{ fontSize: "1.6em" }}>
                             <h1>Welcome, <span style={{ color: "#aaa" }}>Admin</span></h1>
                             <p style={{ color: "#777" }}>Dashboard Control Panel</p>
                         </div>
@@ -295,6 +295,7 @@ const AdminDashboard = () => {
                 .popup-actions { display:flex; justify-content: space-between; margin-top:1rem; }
                 .close-btn { background: #666; padding: 0.7rem 1.2rem; border-radius: 6px; border: none; cursor:pointer; color:white; }
                 .save-btn { background: green; padding: 0.7rem 1.2rem; border-radius:6px; border:none; cursor:pointer; color:white; }
+                @media (max-width: 730px) {#admin-header { flex-direction: column; } #admin-name { font-size:1.2em !important; } }
             `}</style>
         </div>
     );

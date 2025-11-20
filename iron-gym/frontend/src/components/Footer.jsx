@@ -12,14 +12,13 @@ const Footer = () => {
                 backdropFilter: "blur(10px)",
                 borderTop: "1px solid rgba(255, 255, 255, 0.1)",
                 color: "#fff",
-                padding: "3em 2em 1em",
+                padding: "3em 1.5em 1.5em",
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
-                justifyContent: "center",
             }}
         >
-            {/* Üst Kısım */}
+            {/* Üst Bölüm */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -28,46 +27,47 @@ const Footer = () => {
                 style={{
                     display: "flex",
                     flexWrap: "wrap",
-                    justifyContent: "space-between",
+                    justifyContent: "center",
                     alignItems: "flex-start",
                     width: "100%",
                     maxWidth: "1100px",
                     marginBottom: "2em",
-                    gap: "2em",
+                    gap: "2.5em",
+                    textAlign: "center",
                 }}
             >
-                {/* Sol - Logo + açıklama */}
+                {/* Sol - Logo ve açıklama */}
                 <div
                     style={{
                         flex: 1,
-                        minWidth: "250px",
+                        minWidth: "220px",
+                        maxWidth: "320px",
                         display: "flex",
                         flexDirection: "column",
-                        alignItems: "flex-start",
+                        alignItems: "center",
                     }}
                 >
-                    <a href="#">
-                        <img
-                            src={logo}
-                            alt="LOGO"
-                            style={{
-                                width: "19em",
-                                height: "auto",
-                                objectFit: "contain",
-                                marginBottom: "1rem",
-                            }}
-                        />
-                    </a>
-                    <p style={{ color: "#bbb", maxWidth: "300px", fontSize: "0.95rem" }}>
+                    <img
+                        src={logo}
+                        alt="LOGO"
+                        style={{
+                            width: "14em",
+                            maxWidth: "80%",
+                            height: "auto",
+                            marginBottom: "1rem",
+                        }}
+                    />
+                    <p style={{ color: "#bbb", fontSize: "1rem" }}>
                         Empower your fitness journey with AI-driven training and nutrition tools.
                     </p>
                 </div>
 
-                {/* Orta - Menü linkleri */}
+                {/* Orta - Menüler */}
                 <div
                     style={{
                         flex: 1,
-                        minWidth: "200px",
+                        minWidth: "180px",
+                        maxWidth: "250px",
                         display: "flex",
                         flexDirection: "column",
                         alignItems: "center",
@@ -81,7 +81,7 @@ const Footer = () => {
                             href={"#" + item.toLowerCase()}
                             style={{
                                 color: "#ccc",
-                                fontSize: "1.5rem",
+                                fontSize: "1.2rem",
                                 textDecoration: "none",
                                 transition: "0.3s ease",
                             }}
@@ -93,40 +93,36 @@ const Footer = () => {
                     ))}
                 </div>
 
-                {/* Sağ - Sosyal medya ikonları */}
+                {/* Sağ - Sosyal medya */}
                 <div
                     style={{
                         flex: 1,
-                        minWidth: "200px",
+                        minWidth: "180px",
+                        maxWidth: "250px",
                         display: "flex",
                         justifyContent: "center",
                         alignItems: "center",
                         gap: "1.2rem",
                     }}
                 >
-                    {[
-                        { icon: <FaInstagram />, color: "#E1306C" },
-                        { icon: <FaFacebookF />, color: "#1877F2" },
-                        { icon: <FaTwitter />, color: "#1DA1F2" },
-                        { icon: <FaLinkedinIn />, color: "#0077B5" },
-                    ].map((social, i) => (
+                    {[FaInstagram, FaFacebookF, FaTwitter, FaLinkedinIn].map((Icon, i) => (
                         <motion.a
                             key={i}
                             href="#"
-                            whileHover={{ scale: 1.2 }}
+                            whileHover={{ scale: 1.25 }}
                             style={{
-                                fontSize: "1.4rem",
-                                color: social.color,
+                                fontSize: "1.6rem",
+                                color: "#fff",
                                 transition: "0.3s ease",
                             }}
                         >
-                            {social.icon}
+                            <Icon />
                         </motion.a>
                     ))}
                 </div>
             </motion.div>
 
-            {/* Alt Kısım */}
+            {/* Alt Bölüm */}
             <div
                 style={{
                     borderTop: "1px solid rgba(255, 255, 255, 0.1)",
@@ -135,7 +131,7 @@ const Footer = () => {
                     textAlign: "center",
                     paddingTop: "1em",
                     color: "#777",
-                    fontSize: "0.9rem",
+                    fontSize: "0.95rem",
                 }}
             >
                 © {new Date().getFullYear()} Iron Squad. All rights reserved.

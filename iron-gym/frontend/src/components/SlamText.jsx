@@ -35,6 +35,7 @@ const SlamText = ({ children }) => {
     return (
         <div ref={ref} style={{ position: 'relative' }}>
             <motion.img
+                id='balyoz'
                 src={hammerImageUrl}
                 alt="Balyoz Animasyonu"
                 style={{

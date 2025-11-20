@@ -23,6 +23,7 @@ const BigText = ({ text, color = "#e0e0e0", bg = "transparent" }) => {
 
     return (
         <section
+            className="big-text-section"
             ref={ref}
             style={{
                 position: "relative",

@@ -106,12 +106,14 @@ const LandingPage = () => {
 
                 <div
                     style={{
-                        display: "flex",
+                        display: "grid",
+                        gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
                         gap: "30px",
-                        flexWrap: "wrap",
-                        justifyContent: "center",
+                        width: "100%",
+                        boxSizing: "border-box",
                         zIndex: 2,
                         position: "relative",
+                        justifyItems: "center", // kartları ortalar
                     }}
                 >
                     <motion.div variants={itemVariants}>
@@ -124,6 +126,7 @@ const LandingPage = () => {
                         <Customer />
                     </motion.div>
                 </div>
+
             </motion.section>
             <SlamText>
                 <BigText
